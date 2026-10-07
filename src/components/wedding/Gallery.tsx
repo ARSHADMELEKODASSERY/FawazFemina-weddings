@@ -34,7 +34,7 @@ export function Gallery() {
           <motion.div role="dialog" aria-modal="true" aria-label="Photo viewer"
             className="fixed inset-0 z-[80] grid place-items-center bg-ink/80 p-6 backdrop-blur-sm"
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setOpen(null)}>
-            <motion.img key={open} src={wedding.gallery[open].src} alt={wedding.gallery[open].alt}
+            <motion.img key={open} src={wedding.gallery[open]!.src} alt={wedding.gallery[open]!.alt}
               className="arch max-h-[80vh] w-auto max-w-full border border-gold/60 object-cover"
               initial={{ scale: 0.92, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 0.6, ease: EASE }} />
             <button type="button" autoFocus aria-label="Close" onClick={() => setOpen(null)} className="glass absolute right-5 top-5 grid h-10 w-10 place-items-center rounded-full text-ink">
