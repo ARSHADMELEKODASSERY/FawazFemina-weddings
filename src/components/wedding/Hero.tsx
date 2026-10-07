@@ -88,9 +88,9 @@ export function Hero({ start }: { start: boolean }) {
           </h1>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: base + 4.4, duration: 1, ease: EASE }}>
             <div className="mx-auto mt-8 flex items-center justify-center gap-4">
-              <span className="gold-rule w-12" />
-              <p className="label-caps">{d.weekday} · {d.day} {d.month} {d.year}</p>
-              <span className="gold-rule w-12" />
+              <span className="gold-rule w-8" />
+              <p className="label-caps whitespace-nowrap text-[0.62rem]">{d.weekday} · {d.day} {d.month} {d.year}</p>
+              <span className="gold-rule w-8" />
             </div>
           </motion.div>
           <motion.a href="#countdown" aria-label="Scroll to countdown" className="mx-auto mt-14 flex h-10 w-6 justify-center rounded-full border border-gold/60 pt-2"
