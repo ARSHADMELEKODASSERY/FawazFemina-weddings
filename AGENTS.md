@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- All invitation copy, dates, contacts and feature toggles live in src/config/wedding.ts; components read from it — keeps the invite editable in one place.
+- RSVPs go to the public.rsvps table with insert-only anon access — guests submit without accounts, nobody can read responses from the browser.
