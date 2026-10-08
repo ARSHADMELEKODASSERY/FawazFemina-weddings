@@ -27,7 +27,7 @@ export function Gallery() {
       <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 [scrollbar-width:none] sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-visible sm:px-8">
         {wedding.gallery.map((g, i) => (
           <Button variant="outline" key={i} type="button" onClick={() => setOpen(i)} aria-label={`Open photo: ${g.alt}`}
-            className="arch press h-auto w-[78%] min-w-0 shrink-0 snap-center overflow-hidden border border-gold/50 bg-ivory p-1.5 shadow-[var(--shadow-soft)] sm:w-full">
+            className="press h-auto w-[78%] min-w-0 shrink-0 snap-center overflow-hidden rounded-t-[999px] rounded-b-[1.25rem] border border-gold/50 bg-ivory p-1.5 shadow-[var(--shadow-soft)] sm:w-full">
             <img src={g.src} alt={g.alt} loading="lazy" width={768} height={1024} className="arch aspect-[3/4] w-full object-cover" />
           </Button>
         ))}

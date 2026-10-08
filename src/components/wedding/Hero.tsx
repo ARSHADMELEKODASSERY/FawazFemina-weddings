@@ -66,7 +66,7 @@ export function Hero({ start }: { start: boolean }) {
       <motion.img src={florals.garland} alt="" aria-hidden width={1536} height={768}
         style={{ y: front, x: useTransform(tx, (v) => v) }}
         initial={{ opacity: 0, y: 40 }} animate={start ? { opacity: 1 } : {}} transition={{ duration: 1.8, delay: 0.2, ease: EASE }}
-        className="pointer-events-none absolute -bottom-10 left-1/2 w-[120%] max-w-[900px] -translate-x-1/2 drop-shadow-[0_10px_18px_rgba(80,60,40,0.18)]" />
+        className="pointer-events-none absolute -bottom-10 left-1/2 w-[120%] max-w-[600px] -translate-x-1/2 drop-shadow-[0_10px_18px_rgba(80,60,40,0.18)]" />
 
       {start && (
         <div className="relative z-10 w-full max-w-2xl">
