@@ -17,9 +17,9 @@ export function Monogram({ size = 160 }: { size?: number }) {
         <circle cx="50" cy="50" r="44.5" fill="none" stroke="url(#g)" strokeWidth="0.3" />
       </svg>
       <span className="foil font-script leading-none" style={{ fontSize: size * 0.32 }}>
-        {wedding.monogram.bride}
-        <span className="mx-0.5 font-display italic" style={{ fontSize: size * 0.16 }}>&amp;</span>
         {wedding.monogram.groom}
+        <span className="mx-0.5 font-display italic" style={{ fontSize: size * 0.16 }}>&amp;</span>
+        {wedding.monogram.bride}
       </span>
     </div>
   );

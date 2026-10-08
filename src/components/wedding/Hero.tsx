@@ -70,20 +70,21 @@ export function Hero({ start }: { start: boolean }) {
 
       {start && (
         <div className="relative z-10 w-full max-w-2xl">
+          <p lang="ar" dir="rtl" className="mb-5 font-display text-3xl text-gold-deep">{wedding.invocation}</p>
           <motion.p className="label-caps text-muted-foreground" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: base, duration: 1, ease: EASE }}>
             {wedding.tagline}
           </motion.p>
           <h1 className="mt-6">
-            <span className="sr-only">{wedding.bride.name} and {wedding.groom.name}</span>
+             <span className="sr-only">{wedding.groom.name} and {wedding.bride.name}</span>
             <span aria-hidden>
-              <ScriptName text={wedding.bride.name} delay={base + 0.6} />
+              <ScriptName text={wedding.groom.name} delay={base + 0.6} />
               <motion.span
                 className="foil my-1 block font-display text-5xl italic"
                 initial={{ opacity: 0, scale: 0.7, filter: "drop-shadow(0 0 0 transparent)" }}
                 animate={{ opacity: 1, scale: 1, filter: "drop-shadow(0 0 14px rgba(230,203,138,0.8))" }}
                 transition={{ delay: base + 2.2, duration: 1.2, ease: EASE }}
               >&amp;</motion.span>
-              <ScriptName text={wedding.groom.name} delay={base + 2.8} />
+              <ScriptName text={wedding.bride.name} delay={base + 2.8} />
             </span>
           </h1>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: base + 4.4, duration: 1, ease: EASE }}>
@@ -92,6 +93,8 @@ export function Hero({ start }: { start: boolean }) {
               <p className="label-caps min-w-0 text-[0.62rem]">{d.weekday} · {d.day} {d.month} {d.year}</p>
               <span className="gold-rule w-4 shrink-0 sm:w-8" />
             </div>
+            <p className="mt-3 font-display text-lg italic text-gold-deep">({wedding.secondaryDate})</p>
+            <p className="mx-auto mt-5 max-w-lg font-display text-xl italic leading-relaxed">{wedding.invitation}</p>
           </motion.div>
           <motion.a href="#countdown" aria-label="Scroll to countdown" className="mx-auto mt-14 flex h-10 w-6 justify-center rounded-full border border-gold/60 pt-2"
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: base + 5, duration: 1 }}>

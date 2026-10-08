@@ -28,7 +28,7 @@ export function BottomDock({ visible, onSave, onLocation }: { visible: boolean; 
     <motion.nav aria-label="Quick actions" initial={{ y: 100, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 1, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
       className="fixed inset-x-0 bottom-[max(0.9rem,env(safe-area-inset-bottom))] z-50 mx-auto w-[calc(100%-2rem)] max-w-[440px]">
       <ul className="glass flex justify-between rounded-full p-1.5 shadow-[var(--shadow-soft)]">
-        {items.map((it) => {
+        {items.filter((it) => it.key !== "contact" || wedding.contacts.length > 0).map((it) => {
           const on = active === it.key;
           return (
             <li key={it.key} className="flex-1">

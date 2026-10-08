@@ -23,7 +23,7 @@ export function EventTimeline({ onLocation }: { onLocation: (ev: WeddingEvent) =
           <motion.path d="M8 0 C 2 12, 14 22, 8 34 S 2 56, 8 68 S 14 88, 8 100" fill="none" stroke="url(#vine)" strokeWidth="0.8"
             vectorEffect="non-scaling-stroke" style={{ pathLength: len }} />
         </svg>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className={`grid grid-cols-1 gap-8 ${wedding.events.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-xl"}`}>
           {wedding.events.map((ev, i) => (
             <Reveal key={ev.id} delay={i * 0.1} className="relative">
               <span className="absolute -left-[1.85rem] top-8 h-3 w-3 rotate-45 border border-gold bg-ivory" aria-hidden />

@@ -19,6 +19,8 @@ function Card({ who, label, side }: { who: typeof wedding.bride; label: string; 
           <h3 className="mt-1 break-words font-script text-4xl leading-tight sm:text-5xl"><FoilText>{who.name}</FoilText></h3>
           <p className="mt-3 font-display text-sm italic text-muted-foreground">{who.parentsLabel}</p>
           <p className="mt-1 font-display text-[0.95rem] leading-snug">{who.parents}</p>
+          <p className="mt-2 font-display text-sm leading-relaxed text-muted-foreground">{who.address}</p>
+          {who.grandparents && <p className="mt-3 font-display text-sm italic leading-relaxed">{who.grandparents}</p>}
         </div>
       </article>
     </Reveal>
@@ -30,8 +32,8 @@ export function FamilyCards() {
     <section id="families" className="mx-auto w-full max-w-3xl px-5 py-16 sm:px-8 lg:py-20">
       <SectionHeading {...wedding.sections.families} />
       <div className="grid grid-cols-1 gap-6 min-[400px]:grid-cols-2 sm:gap-8">
-        <Card who={wedding.bride} label="The Bride" side={-1} />
-        <Card who={wedding.groom} label="The Groom" side={1} />
+        <Card who={wedding.groom} label={wedding.familyLabels.groom} side={-1} />
+        <Card who={wedding.bride} label={wedding.familyLabels.bride} side={1} />
       </div>
     </section>
   );
