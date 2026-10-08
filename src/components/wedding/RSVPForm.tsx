@@ -57,7 +57,7 @@ export function RSVPForm() {
   };
 
   return (
-    <section id="rsvp" className="px-5 py-16">
+    <section id="rsvp" className="mx-auto w-full max-w-2xl px-5 py-16 sm:px-8 lg:py-20">
       <SectionHeading {...wedding.sections.rsvp} />
       <Reveal>
         <div className="relative overflow-hidden rounded-3xl border border-gold/40 bg-ivory/90 p-6 shadow-[var(--shadow-soft)]">
@@ -78,7 +78,7 @@ export function RSVPForm() {
                 </label>
                 <fieldset>
                   <legend className="label-caps mb-3 text-[0.6rem] text-gold-deep">{c.attending}</legend>
-                  <div className="grid grid-cols-2 gap-2">
+                  <div className="grid grid-cols-1 gap-2 min-[375px]:grid-cols-2">
                     {(["yes", "no"] as const).map((o) => (
                       <label key={o} className={`press cursor-pointer rounded-full border px-3 py-3 text-center font-display text-sm italic transition-colors ${attending === o ? "border-primary bg-primary text-primary-foreground" : "border-gold/50"}`}>
                         <input type="radio" value={o} {...register("attending")} className="sr-only" />
