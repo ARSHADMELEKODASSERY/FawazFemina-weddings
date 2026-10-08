@@ -22,7 +22,7 @@ export function PetalField({ count = 16 }: { count?: number }) {
   }, [count]);
   if (reduce) return null;
   return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 z-30 mx-auto max-w-[480px] overflow-hidden">
+    <div aria-hidden className="pointer-events-none fixed inset-0 z-30 mx-auto max-w-[1200px] overflow-hidden">
       {petals.map((p, i) => (
         <span
           key={i}

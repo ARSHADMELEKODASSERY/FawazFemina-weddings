@@ -48,7 +48,7 @@ export const MusicToggle = forwardRef<MusicHandle, { visible: boolean }>(functio
       <audio ref={audio} src={wedding.media.music} loop preload="none" onError={() => setAvailable(false)} />
       {visible && available && (
         <button type="button" onClick={toggle} aria-pressed={playing} aria-label={playing ? "Pause background music" : "Play background music"}
-          className="glass press fixed right-[max(1rem,calc(50%-240px+1rem))] top-[max(1rem,env(safe-area-inset-top))] z-50 flex h-11 w-11 items-center justify-center gap-[3px] rounded-full">
+          className="glass press fixed right-[max(1rem,calc((100vw-1200px)/2+1rem))] top-[max(1rem,env(safe-area-inset-top))] z-50 flex h-11 w-11 items-center justify-center gap-[3px] rounded-full">
           {[0, 1, 2, 3].map((i) => (
             <span key={i} className="block w-[2px] rounded-full bg-gold-deep"
               style={{ height: 14, transformOrigin: "bottom", transform: playing ? undefined : "scaleY(0.3)", animation: playing ? `eq ${0.8 + i * 0.15}s ease-in-out ${i * 0.1}s infinite` : "none" }} />

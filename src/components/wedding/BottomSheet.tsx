@@ -16,10 +16,10 @@ export function BottomSheet({ open, onClose, title, children }: { open: boolean;
   return (
     <AnimatePresence>
       {open && (
-        <div className="fixed inset-0 z-[75] mx-auto max-w-[480px]">
+        <div className="fixed inset-0 z-[75]">
           <motion.div className="absolute inset-0 bg-ink/40 backdrop-blur-[2px]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={onClose} />
           <motion.div ref={ref} tabIndex={-1} role="dialog" aria-modal="true" aria-label={title}
-            className="absolute inset-x-0 bottom-0 rounded-t-[2rem] border-t border-gold/50 bg-ivory px-6 pb-[max(2rem,env(safe-area-inset-bottom))] pt-3 outline-none"
+            className="absolute inset-x-0 bottom-0 mx-auto max-h-[85dvh] w-full max-w-xl overflow-y-auto rounded-t-[2rem] border-t border-gold/50 bg-ivory px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-3 outline-none sm:bottom-8 sm:rounded-[2rem] sm:border sm:px-8"
             initial={{ y: "100%" }} animate={{ y: 0 }} exit={{ y: "100%" }} transition={{ duration: 0.6, ease: EASE }}
             drag="y" dragConstraints={{ top: 0, bottom: 0 }} dragElastic={{ top: 0, bottom: 0.6 }}
             onDragEnd={(_, i) => { if (i.offset.y > 100 || i.velocity.y > 500) onClose(); }}>

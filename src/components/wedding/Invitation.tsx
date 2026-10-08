@@ -30,7 +30,7 @@ export function Invitation() {
   const sheetEvents = sheet?.kind === "location" && sheet.ev ? [sheet.ev] : wedding.events;
 
   return (
-    <div className="grain relative mx-auto min-h-screen max-w-[480px] overflow-x-clip bg-ivory shadow-[var(--shadow-column)]">
+    <div className="grain relative mx-auto min-h-screen w-full max-w-[1200px] overflow-x-clip bg-ivory shadow-[var(--shadow-column)]">
       <Splash onOpen={onOpen} />
       <MusicToggle ref={music} visible={opened} />
       {opened && <PetalField count={16} />}

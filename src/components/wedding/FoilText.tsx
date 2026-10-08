@@ -21,7 +21,7 @@ export function SectionHeading({ eyebrow, title }: { eyebrow: string; title: str
   return (
     <div className="mb-10 text-center">
       <p className="label-caps text-muted-foreground">{eyebrow}</p>
-      <h2 className="mt-3 font-display text-[clamp(2.2rem,9vw,3rem)] italic leading-none">
+      <h2 className="mt-3 break-words font-display text-4xl italic leading-tight sm:text-5xl">
         <FoilText>{title}</FoilText>
       </h2>
       <Ornament className="mt-4" />

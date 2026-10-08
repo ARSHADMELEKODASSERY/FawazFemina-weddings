@@ -41,7 +41,7 @@ export function Splash({ onOpen }: { onOpen: () => void }) {
     <AnimatePresence>
       {!gone && (
         <motion.div
-          className="fixed inset-0 z-[70] mx-auto max-w-[480px] overflow-hidden"
+          className="fixed inset-0 z-[70] mx-auto max-w-[1200px] overflow-hidden"
           exit={{ opacity: 0 }}
           transition={{ duration: 0.6 }}
         >
@@ -59,7 +59,7 @@ export function Splash({ onOpen }: { onOpen: () => void }) {
             type="button"
             onClick={open}
             aria-label={wedding.splash.prompt}
-            className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-8"
+            className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-6 px-6 py-8 sm:gap-8"
             animate={opening ? { opacity: 0 } : { opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5, ease: EASE }}
           >
@@ -71,7 +71,7 @@ export function Splash({ onOpen }: { onOpen: () => void }) {
                 animate={opening ? { opacity: 0, scale: 1.4 } : { opacity: 1, scale: 1 }}
                 transition={{ duration: opening ? 1.2 : 1.6, delay: opening ? 0 : 0.2 + i * 0.1, ease: EASE }}
               >
-                <FloralCorner pos={p} size="w-48" />
+                <FloralCorner pos={p} size="w-36 sm:w-48 lg:w-72" />
               </motion.div>
             ))}
 

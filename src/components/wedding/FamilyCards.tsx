@@ -5,7 +5,7 @@ import { Reveal } from "./Reveal";
 
 function Card({ who, label, side }: { who: typeof wedding.bride; label: string; side: -1 | 1 }) {
   return (
-    <Reveal x={side * 40} className="flex-1">
+    <Reveal x={side * 40} className="min-w-0">
       <article className="arch relative flex h-full flex-col items-center border border-gold/50 bg-ivory/70 p-2 text-center shadow-[var(--shadow-soft)]">
         <div className="arch relative flex w-full flex-1 flex-col items-center border border-gold/30 bg-parchment/60 px-3 pb-6 pt-6">
           <div className="arch mb-4 aspect-[3/4] w-full overflow-hidden bg-blush/40">
@@ -16,7 +16,7 @@ function Card({ who, label, side }: { who: typeof wedding.bride; label: string; 
             )}
           </div>
           <p className="label-caps text-[0.6rem] text-muted-foreground">{label}</p>
-          <h3 className="mt-1 font-script text-4xl leading-tight"><FoilText>{who.name}</FoilText></h3>
+          <h3 className="mt-1 break-words font-script text-4xl leading-tight sm:text-5xl"><FoilText>{who.name}</FoilText></h3>
           <p className="mt-3 font-display text-sm italic text-muted-foreground">{who.parentsLabel}</p>
           <p className="mt-1 font-display text-[0.95rem] leading-snug">{who.parents}</p>
         </div>
@@ -27,9 +27,9 @@ function Card({ who, label, side }: { who: typeof wedding.bride; label: string; 
 
 export function FamilyCards() {
   return (
-    <section id="families" className="px-5 py-16">
+    <section id="families" className="mx-auto w-full max-w-3xl px-5 py-16 sm:px-8 lg:py-20">
       <SectionHeading {...wedding.sections.families} />
-      <div className="flex gap-3">
+      <div className="grid grid-cols-1 gap-6 min-[400px]:grid-cols-2 sm:gap-8">
         <Card who={wedding.bride} label="The Bride" side={-1} />
         <Card who={wedding.groom} label="The Groom" side={1} />
       </div>

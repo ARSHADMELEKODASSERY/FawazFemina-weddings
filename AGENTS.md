@@ -11,3 +11,4 @@
 
 - All invitation copy, dates, contacts and feature toggles live in src/config/wedding.ts; components read from it — keeps the invite editable in one place.
 - RSVPs go to the public.rsvps table with insert-only anon access — guests submit without accounts, nobody can read responses from the browser.
+- Use a full-width invitation shell with bounded reading sections and breakpoint grids; fixed overlays align to the shell or viewport so phone and desktop layouts stay consistent.
