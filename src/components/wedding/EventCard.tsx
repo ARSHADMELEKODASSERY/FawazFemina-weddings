@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 
 export function EventCard({ ev, onLocation }: { ev: WeddingEvent; onLocation: (ev: WeddingEvent) => void }) {
   const d = partsInTz(ev.start, wedding.timezone);
-  const couple = `${wedding.bride.name} & ${wedding.groom.name}`;
+  const couple = `${wedding.groom.name} & ${wedding.bride.name}`;
   return (
     <motion.article whileHover={{ y: -4 }} whileTap={{ scale: 0.99 }}
       className="relative h-full overflow-hidden rounded-3xl border border-gold/40 bg-ivory/90 p-4 shadow-[var(--shadow-soft)] sm:p-6">
@@ -23,7 +23,7 @@ export function EventCard({ ev, onLocation }: { ev: WeddingEvent; onLocation: (e
           <span className="mt-1 font-display text-sm italic">{d.year}</span>
         </div>
         <div className="min-w-0 text-left">
-          <p className="label-caps text-[0.62rem] text-gold-deep">{d.time}</p>
+           <p className="label-caps text-[0.62rem] text-gold-deep">{d.time} – {partsInTz(ev.end, wedding.timezone).time}</p>
           <p className="mt-2 font-display text-xl leading-tight">{ev.venue}</p>
           <p className="mt-1 text-sm text-muted-foreground">{ev.address}</p>
           {ev.note && <p className="mt-2 font-display text-sm italic text-primary">{ev.note}</p>}

@@ -21,7 +21,7 @@ export function Invitation() {
   const [opened, setOpened] = useState(false);
   const [sheet, setSheet] = useState<Sheet>(null);
   const music = useRef<MusicHandle>(null);
-  const couple = `${wedding.bride.name} & ${wedding.groom.name}`;
+  const couple = `${wedding.groom.name} & ${wedding.bride.name}`;
 
   useEffect(() => { document.body.style.overflow = opened ? "" : "hidden"; }, [opened]);
   const close = useCallback(() => setSheet(null), []);
