@@ -14,6 +14,21 @@ export type WeddingEvent = {
   note?: string;
 };
 
+export type WeddingPerson = {
+  name: string;
+  fullName: string;
+  title?: string;
+  parentsLabel: string;
+  parents: string;
+  address: string;
+  grandparents: string;
+  portrait: string;
+};
+
+export function personName(person: Pick<WeddingPerson, "name" | "title">) {
+  return [person.title?.trim(), person.name].filter(Boolean).join(" ");
+}
+
 export const wedding = {
   timezone: "Asia/Kolkata",
   tagline: "Together with their families",
@@ -23,23 +38,25 @@ export const wedding = {
   monogram: { groom: "S", bride: "A" },
   splash: { prompt: "Tap to open the invitation", subtitle: "A celebration of love" },
   bride: {
-    name: "Dr. Anjuna Parveen",
-    fullName: "Dr. Anjuna Parveen",
+    name: "Anjuna Parveen",
+    fullName: "Anjuna Parveen",
+    title: "",
     parentsLabel: "Daughter of",
     parents: "Mr. Kunhimoinkutty MC & Mrs. Suhara P",
     address: "Melechiladi veed, Kanniparamb, Mavoor",
     grandparents: "",
     portrait: "" as string, // e.g. "/assets/bride.webp"
-  },
+  } satisfies WeddingPerson,
   groom: {
-    name: "Er. Shameem Shah",
-    fullName: "Er. Shameem Shah",
+    name: "Shameem Shah",
+    fullName: "Shameem Shah",
+    title: "",
     parentsLabel: "Son of",
     parents: "Mr. Muhammed Abbas TC & Mrs. Thahira Mk",
     address: "Vellekkal House, Chaliyappadam, Chaliyam",
     grandparents: "Grand s/o Late Muhammed Tc & Mohammed kutty Haji Mk",
     portrait: "" as string,
-  },
+  } satisfies WeddingPerson,
   mainDate: "2026-12-20T18:00:00+05:30",
   secondaryDate: "1448 Rajab —11",
   countdown: {
@@ -96,8 +113,10 @@ export const wedding = {
   },
   site: {
     title: "Shameem Shah & Anjuna Parveen — Wedding Invitation",
-    description: "Celebrate the wedding of Er. Shameem Shah & Dr. Anjuna Parveen on Sunday, 20 December 2026, from 6:00 pm to 9:00 pm at Ferry Land, Karuvanthuruthy.",
+    description: "Celebrate the wedding of Shameem Shah & Anjuna Parveen on Sunday, 20 December 2026, from 6:00 pm to 9:00 pm at Ferry Land, Karuvanthuruthy.",
   },
 };
 
 export type Wedding = typeof wedding;
+
+export const coupleName = `${personName(wedding.groom)} & ${personName(wedding.bride)}`;
