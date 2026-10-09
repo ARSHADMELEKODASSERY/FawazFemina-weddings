@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ExternalLink, CalendarPlus } from "lucide-react";
-import { wedding, type WeddingEvent } from "@/config/wedding";
+import { wedding, coupleName, type WeddingEvent } from "@/config/wedding";
 import { downloadIcs, partsInTz } from "@/lib/wedding-utils";
 import { BottomDock } from "./BottomDock";
 import { BottomSheet } from "./BottomSheet";
@@ -21,7 +21,7 @@ export function Invitation() {
   const [opened, setOpened] = useState(false);
   const [sheet, setSheet] = useState<Sheet>(null);
   const music = useRef<MusicHandle>(null);
-  const couple = `${wedding.groom.name} & ${wedding.bride.name}`;
+  const couple = coupleName;
 
   useEffect(() => { document.body.style.overflow = opened ? "" : "hidden"; }, [opened]);
   const close = useCallback(() => setSheet(null), []);

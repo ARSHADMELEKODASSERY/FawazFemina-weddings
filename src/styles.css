@@ -2,6 +2,14 @@
 @source "../src";
 @import "tw-animate-css";
 
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 400; font-display: swap; src: url("@fontsource/cormorant-garamond/files/cormorant-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 400; font-display: swap; src: url("@fontsource/cormorant-garamond/files/cormorant-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Pinyon Script"; font-style: normal; font-weight: 400; font-display: swap; src: url("@fontsource/pinyon-script/files/pinyon-script-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 400; font-display: swap; src: url("@fontsource/jost/files/jost-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Amiri"; font-style: normal; font-weight: 400; font-display: swap; src: url("@fontsource/amiri/files/amiri-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -29,6 +37,9 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
+  --color-ink-names: var(--ink-names);
+  --color-ink-body: var(--ink-body);
+  --color-gold-text: var(--gold-text);
   --color-ivory: var(--ivory);
   --color-parchment: var(--parchment);
   --color-ink: var(--ink);
@@ -45,15 +56,23 @@
 
 :root {
   --radius: 0.75rem;
-  --ivory: oklch(0.977 0.011 80);
+  --ivory: #FAF6EE;
+  --ink-names: #2F4A3C;
+  --ink-body: #3A332E;
+  --gold-text: #8A6B2F;
+  --gold-foil-deep: #9C7A34;
+  --gold-foil: linear-gradient(#E6CB8A, #C6A15B, #9C7A34);
+  --hero-scrim: radial-gradient(ellipse at center, color-mix(in srgb, var(--ivory) 85%, transparent) 30%, transparent 74%);
+  --shadow-names: 0 1px 12px color-mix(in srgb, var(--ivory) 90%, transparent);
+  --monogram-sheen: #FFF3D1;
   --parchment: oklch(0.942 0.022 80);
-  --ink: oklch(0.255 0.012 50);
-  --gold: oklch(0.72 0.095 80);
-  --gold-light: oklch(0.85 0.085 85);
-  --gold-deep: oklch(0.57 0.09 78);
-  --blush: oklch(0.89 0.03 20);
-  --sage: oklch(0.75 0.035 135);
-  --emerald: oklch(0.38 0.055 168);
+  --ink: var(--ink-body);
+  --gold: #C6A15B;
+  --gold-light: #E6CB8A;
+  --gold-deep: var(--gold-text);
+  --blush: #F2D7D5;
+  --sage: #A9B8A0;
+  --emerald: var(--ink-names);
 
   --background: var(--ivory);
   --foreground: var(--ink);
@@ -91,20 +110,14 @@
     background: var(--gradient-backdrop);
     color: var(--color-foreground);
     font-family: var(--font-sans);
-    font-weight: 300;
+    font-weight: 400;
     -webkit-font-smoothing: antialiased;
   }
   :focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 3px; border-radius: 4px; }
 }
 
 @utility foil {
-  background-image: var(--gradient-gold);
-  background-size: 250% 100%;
-  background-position: 100% 0;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: shimmer 6s var(--ease-lux) infinite;
+  color: var(--gold-text);
 }
 @utility gold-rule {
   height: 1px;
@@ -114,7 +127,7 @@
   font-family: var(--font-sans);
   text-transform: uppercase;
   letter-spacing: 0.28em;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 400;
 }
 @utility glass {
@@ -152,7 +165,7 @@
   border: 1px solid var(--gold);
   color: var(--gold-deep);
   background: oklch(0.98 0.01 80 / 70%);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   &:hover { background: var(--parchment); }
@@ -166,7 +179,7 @@
   padding: 0.85rem 1.5rem;
   background: var(--primary);
   color: var(--primary-foreground);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
   box-shadow: var(--shadow-soft);
@@ -202,3 +215,21 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.2s !important; scroll-behavior: auto !important; }
 }
+
+/* Name sizing follows the bounded reading area, never the viewport. */
+.name-container { container-type: inline-size; }
+.couple-name { display: block; white-space: nowrap; font-family: var(--font-display); font-weight: 500; font-style: italic; font-size: clamp(2.4rem, 9cqw, 4.5rem); letter-spacing: 0; line-height: 1.1; color: var(--ink-names); text-shadow: var(--shadow-names); }
+.family-name { font-size: clamp(1.3rem, 9cqw, 2.6rem); }
+.name-amp { display: block; font-family: var(--font-script); font-size: clamp(3.12rem, 11.7cqw, 5.85rem); line-height: 1; color: var(--gold-text); }
+.hero-reading::before { content: ""; position: absolute; inset: -3rem -1rem; z-index: -1; background: var(--hero-scrim); pointer-events: none; }
+.arabic-invocation { font-family: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", serif; color: var(--ink-names); line-height: 1.7; }
+.invitation-body { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; line-height: 1.7; color: var(--ink-body); }
+.monogram-letters { font-family: var(--font-display); font-weight: 500; font-size: 64px; letter-spacing: 0; }
+.monogram-amp { font-family: var(--font-script); font-weight: 400; font-size: 34px; }
+.monogram-mask { fill: var(--monogram-sheen); }
+.monogram-highlight { fill: var(--monogram-sheen); opacity: 0.7; transform: skewX(-18deg); animation: monogram-sweep 6s var(--ease-lux) infinite; }
+@keyframes monogram-sweep { 0%, 60% { transform: translateX(0) skewX(-18deg); } 100% { transform: translateX(400px) skewX(-18deg); } }
+.label-caps { font-size: 0.75rem; }
+#home .label-caps { line-height: 1.8; }
+#events .label-caps { letter-spacing: 0.06em; }
+#countdown .label-caps { letter-spacing: 0.12em; }

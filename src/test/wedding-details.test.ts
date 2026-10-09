@@ -1,8 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { wedding } from "@/config/wedding";
+import { personName, wedding } from "@/config/wedding";
 import { partsInTz } from "@/lib/wedding-utils";
 
 describe("Uploaded wedding schedule", () => {
+  it("omits an unset or empty optional title", () => {
+    expect(personName({ name: "Shameem Shah" })).toBe("Shameem Shah");
+    expect(personName({ name: "Anjuna Parveen", title: "" })).toBe("Anjuna Parveen");
+  });
+
+  it("includes a title only when explicitly supplied", () => {
+    expect(personName({ name: "Example Guest", title: "  Mr.  " })).toBe("Mr. Example Guest");
+  });
   it("uses Sunday 20 December 2026 for the wedding and countdown", () => {
     expect(wedding.mainDate).toBe("2026-12-20T18:00:00+05:30");
     expect(wedding.events).toHaveLength(1);

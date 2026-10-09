@@ -1,8 +1,8 @@
 import { MessageCircle, Phone, Share2 } from "lucide-react";
 import { useState } from "react";
-import { wedding } from "@/config/wedding";
+import { wedding, personName } from "@/config/wedding";
 import { florals } from "./FloralLayer";
-import { FoilText, Ornament, SectionHeading } from "./FoilText";
+import { Ornament, SectionHeading } from "./FoilText";
 import { Reveal } from "./Reveal";
 import { Monogram } from "./Splash";
 
@@ -38,10 +38,10 @@ export function ContactFooter() {
 
       <footer className="relative overflow-hidden px-6 pb-36 pt-10 text-center">
         <Reveal>
-          <p className="mx-auto max-w-xs font-display text-xl italic leading-relaxed">{wedding.closing.message}</p>
+          <p className="invitation-body mx-auto max-w-xs">{wedding.closing.message}</p>
           <Ornament className="my-8" />
           <p className="label-caps text-muted-foreground">{wedding.closing.signoff}</p>
-          <p className="mt-2 break-words font-script text-4xl sm:text-5xl"><FoilText>{wedding.groom.name} &amp; {wedding.bride.name}</FoilText></p>
+          <div className="name-container mx-auto mt-2 w-full max-w-2xl"><p className="couple-name">{personName(wedding.groom)}</p><span className="name-amp my-1">&amp;</span><p className="couple-name">{personName(wedding.bride)}</p></div>
           <div className="mt-8 flex justify-center"><Monogram size={84} /></div>
           <button type="button" onClick={share} className="btn-solid press mt-10"><Share2 className="h-3.5 w-3.5" /> {copied ? "Link copied" : wedding.closing.share}</button>
         </Reveal>
