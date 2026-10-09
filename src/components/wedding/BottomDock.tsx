@@ -36,7 +36,7 @@ export function BottomDock({ visible, onSave, onLocation }: { visible: boolean; 
                 className="press relative flex w-full flex-col items-center gap-0.5 rounded-full py-2">
                 {on && <motion.span layoutId="dock-ind" className="absolute inset-0 rounded-full border border-gold/60 bg-parchment" transition={{ type: "spring", stiffness: 300, damping: 30 }} />}
                 <it.icon className={`relative h-4 w-4 ${on ? "text-gold-deep" : "text-muted-foreground"}`} />
-                <span className={`relative text-[0.58rem] uppercase tracking-[0.16em] ${on ? "text-ink" : "text-muted-foreground"}`}>{it.label}</span>
+                <span className={`relative text-xs uppercase tracking-[0.16em] ${on ? "text-ink" : "text-muted-foreground"}`}>{it.label}</span>
               </button>
             </li>
           );
