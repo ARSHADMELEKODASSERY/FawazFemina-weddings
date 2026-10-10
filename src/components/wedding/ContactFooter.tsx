@@ -1,6 +1,6 @@
 import { MessageCircle, Phone, Share2 } from "lucide-react";
 import { useState } from "react";
-import { wedding, personName } from "@/config/wedding";
+import { wedding } from "@/config/wedding";
 import { florals } from "./FloralLayer";
 import { Ornament, SectionHeading } from "./FoilText";
 import { Reveal } from "./Reveal";
@@ -41,7 +41,7 @@ export function ContactFooter() {
           <p className="invitation-body mx-auto max-w-xs">{wedding.closing.message}</p>
           <Ornament className="my-8" />
           <p className="label-caps text-muted-foreground">{wedding.closing.signoff}</p>
-          <div className="name-container mx-auto mt-2 w-full max-w-2xl"><p className="couple-name">{personName(wedding.groom)}</p><span className="name-amp my-1">&amp;</span><p className="couple-name">{personName(wedding.bride)}</p></div>
+          <div className="name-container mx-auto mt-2 w-full max-w-2xl"><p className="couple-name">{wedding.closing.names}</p></div>
           <div className="mt-8 flex justify-center"><Monogram size={84} /></div>
           <button type="button" onClick={share} className="btn-solid press mt-10"><Share2 className="h-3.5 w-3.5" /> {copied ? "Link copied" : wedding.closing.share}</button>
         </Reveal>
