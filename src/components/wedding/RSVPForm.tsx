@@ -35,7 +35,7 @@ function PetalBurst() {
   );
 }
 
-const field = "w-full border-0 border-b border-gold/50 bg-transparent px-0 py-3 font-display text-lg placeholder:text-muted-foreground/70 focus:border-gold-deep focus:outline-none focus:ring-0";
+const field = "w-full border-0 border-b border-gold/50 bg-transparent px-0 py-3 font-display text-lg placeholder:text-muted-foreground focus:border-gold-deep focus:outline-none focus:ring-0";
 
 export function RSVPForm() {
   const c = wedding.rsvpCopy;

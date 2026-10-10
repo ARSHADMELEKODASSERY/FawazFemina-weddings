@@ -9,7 +9,7 @@ export function Monogram({ size = 160 }: { size?: number }) {
   const gradient = `${id}-gold`;
   const mask = `${id}-letters`;
   const letters = (
-    <text x="120" y="120" textAnchor="middle" dominantBaseline="central" textLength="112" lengthAdjust="spacingAndGlyphs" className="monogram-letters">
+    <text x="120" y="120" textAnchor="middle" dominantBaseline="central" textLength="110" lengthAdjust="spacingAndGlyphs" className="monogram-letters">
       <tspan>{wedding.monogram.groom}</tspan><tspan dx="10" className="monogram-amp">&amp;</tspan><tspan dx="10">{wedding.monogram.bride}</tspan>
     </text>
   );
@@ -96,7 +96,7 @@ export function Splash({ onOpen }: { onOpen: () => void }) {
             <motion.span
               className="label-caps relative z-10 bg-ivory px-3 text-gold-deep"
               initial={{ opacity: 0 }}
-              animate={{ opacity: [0.4, 1, 0.4] }}
+              animate={{ opacity: [0.98, 1, 0.98] }}
               transition={{ duration: 2.6, repeat: Infinity, delay: 1.2 }}
             >
               {wedding.splash.prompt}
