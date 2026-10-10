@@ -92,9 +92,10 @@ export const wedding = {
   closing: {
     message: "Your gracious presence and prayers will be a blessing for the couple",
     signoff: "With love",
+    names: "Zayyan, Family & Friends",
     share: "Share invitation",
   },
-  features: { gallery: true, rsvp: true, music: true, video: false },
+  features: { gallery: false, rsvp: false, music: true, video: false },
   media: {
     music: "/assets/music.mp3", // drop your track in /public/assets/music.mp3
     video: "/assets/hero.mp4",
