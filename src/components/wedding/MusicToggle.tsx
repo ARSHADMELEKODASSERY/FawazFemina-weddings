@@ -13,7 +13,7 @@ export const MusicToggle = forwardRef<MusicHandle, { visible: boolean }>(functio
   const fadeTo = (target: number, ms = 1500) => {
     const a = audio.current; if (!a) return;
     const startV = a.volume, t0 = performance.now();
-    const step = (t: number) => { const p = Math.min(1, (t - t0) / ms); a.volume = startV + (target - startV) * p; if (p < 1) requestAnimationFrame(step); };
+    const step = (t: number) => { const p = Math.max(0, Math.min(1, (t - t0) / ms)); a.volume = startV + (target - startV) * p; if (p < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   };
   const play = () => {

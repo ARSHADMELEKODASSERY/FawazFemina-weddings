@@ -6,3 +6,4 @@
 - [x] Verify real date, location, family details, and groom-first display.
 - [x] Refine centered monogram, typography, contrast and title-free names without changing the invitation structure.
 - [x] Check appearance and existing interactions at 360, 390, 768 and 1280 pixels.
+- [x] Add and verify an original wedding instrumental with working playback controls.

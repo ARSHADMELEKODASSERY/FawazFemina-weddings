@@ -2,6 +2,7 @@
 import moment1 from "@/assets/moment-1.jpg";
 import moment2 from "@/assets/moment-2.jpg";
 import moment3 from "@/assets/moment-3.jpg";
+import weddingMusic from "@/assets/wedding-instrumental.mp3.asset.json";
 
 export type WeddingEvent = {
   id: string;
@@ -97,7 +98,7 @@ export const wedding = {
   },
   features: { gallery: false, rsvp: false, music: true, video: false },
   media: {
-    music: "/assets/music.mp3", // drop your track in /public/assets/music.mp3
+    music: weddingMusic.url,
     video: "/assets/hero.mp4",
     videoPoster: "",
   },
