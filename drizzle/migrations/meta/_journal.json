@@ -8,6 +8,13 @@
       "when": 1791352395223,
       "tag": "0000_create_rsvps",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797097439580,
+      "tag": "0001_constrain_rsvp_submissions",
+      "breakpoints": true
     }
   ]
 }
