@@ -30,4 +30,9 @@ describe("Uploaded wedding schedule", () => {
     expect(event?.address).toBe("Karuvanthuruthy");
     expect(new URL(event?.mapsUrl ?? "").searchParams.get("query")).toBe("Ferry Land Karuvanthuruthy");
   });
+
+  it("uses the corrected groom and bride addresses", () => {
+    expect(wedding.groom.address).toBe("Vellekatt House, Chaliyappadam, Chaliyam");
+    expect(wedding.bride.address).toBe("Melechitadi veed, Kanniparamb, Mavoor");
+  });
 });
