@@ -44,7 +44,7 @@ export const wedding = {
     title: "",
     parentsLabel: "Daughter of",
     parents: "Mr. Kunhimoinkutty MC & Mrs. Suhara P",
-    address: "Melechiladi veed, Kanniparamb, Mavoor",
+    address: "Melechitadi House, Kanniparamb, Mavoor",
     grandparents: "",
     portrait: "" as string, // e.g. "/assets/bride.webp"
   } satisfies WeddingPerson,
@@ -54,7 +54,7 @@ export const wedding = {
     title: "",
     parentsLabel: "Son of",
     parents: "Mr. Muhammed Abbas TC & Mrs. Thahira Mk",
-    address: "Vellekkal House, Chaliyappadam, Chaliyam",
+    address: "Vellekatt House, Chaliyappadam, Chaliyam",
     grandparents: "Grand s/o Late Muhammed Tc & Mohammed kutty Haji Mk",
     portrait: "" as string,
   } satisfies WeddingPerson,
