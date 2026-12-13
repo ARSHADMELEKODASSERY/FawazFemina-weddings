@@ -219,6 +219,7 @@
 /* Name sizing follows the bounded reading area, never the viewport. */
 .name-container { container-type: inline-size; }
 .couple-name { display: block; white-space: nowrap; font-family: var(--font-display); font-weight: 500; font-style: italic; font-size: clamp(2.4rem, 9cqw, 4.5rem); letter-spacing: 0; line-height: 1.1; color: var(--ink-names); text-shadow: var(--shadow-names); }
+.closing-name { font-size: clamp(1.35rem, 5.4cqw, 2.25rem); }
 .family-name { font-size: clamp(1.3rem, 9cqw, 2.6rem); }
 .name-amp { display: block; font-family: var(--font-script); font-size: clamp(3.12rem, 11.7cqw, 5.85rem); line-height: 1; color: var(--gold-text); }
 .hero-reading::before { content: ""; position: absolute; inset: -3rem -1rem; z-index: -1; background: var(--hero-scrim); pointer-events: none; }
