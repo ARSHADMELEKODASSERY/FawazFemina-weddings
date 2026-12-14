@@ -15,4 +15,5 @@
 
 - Format optional person titles through personName and coupleName from the wedding config for displays and calendar entries — prevents inconsistent prefix handling.
 - Self-host subset fonts with font-face declarations and root font preloads — makes invitation typography deterministic without remote stylesheet dependencies.
+- Allow the resolved self-hosted font package in Vitest's file access — route-tree tests load the root's font preloads.
 - Use bounded container-relative name sizing and per-instance SVG monogram IDs — keeps names fitted and avoids duplicate mask references.
