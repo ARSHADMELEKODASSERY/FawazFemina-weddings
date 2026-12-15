@@ -1,10 +1,10 @@
-# Shameemwedsanjuna
+# Fawazfemina
 
 build as per the prompt
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://shameemwedsanjuna.lovable.app
+**Live app**: https://Fawazfemina.lovable.app
 
 ## Build with Lovable
 

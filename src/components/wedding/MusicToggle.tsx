@@ -19,7 +19,7 @@ export const MusicToggle = forwardRef<MusicHandle, { visible: boolean }>(functio
   const play = () => {
     const a = audio.current; if (!a) return;
     a.volume = 0;
-    a.play().then(() => { setPlaying(true); fadeTo(0.6); }).catch(() => setAvailable(false));
+    a.play().then(() => { setPlaying(true); fadeTo(0.6); }).catch(() => setPlaying(false));
   };
 
   useImperativeHandle(ref, () => ({
