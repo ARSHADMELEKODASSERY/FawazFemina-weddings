@@ -117,7 +117,7 @@ export const wedding = {
     title: "Fawaz & Femina — Wedding Invitation",
     description: "Celebrate the wedding of Fawaz & Femina on Saturday, 19 December 2026, from 4:00 pm to 9:00 pm at Palace.ry Resorts, Vazhakkad.",
     url: "https://fawazfemina.vercel.app/",
-    shareImage: moment1,
+    shareImage: "/wedding-preview.jpg",
   },
 };
 
