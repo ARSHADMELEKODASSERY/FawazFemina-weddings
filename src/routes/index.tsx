@@ -3,7 +3,6 @@ import { Invitation } from "@/components/wedding/Invitation";
 import { wedding } from "@/config/wedding";
 
 const shareImageUrl = new URL(wedding.site.shareImage, wedding.site.url).href;
-
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
