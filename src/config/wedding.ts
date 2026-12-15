@@ -43,7 +43,7 @@ export const wedding = {
     title: "",
     parentsLabel: "Daughter of",
     parents: "Mr. Sakeer Hussain & Mrs. Khadeeja",
-    address: "Melechitadi House, Kanniparamb, Mavoor",
+    address: "Thottasseri House, Muthuparamba, Kondotty",
     grandparents: "",
     portrait: "" as string, // e.g. "/assets/bride.webp"
   } satisfies WeddingPerson,
@@ -57,7 +57,7 @@ export const wedding = {
     grandparents: "Grand s/o Late Muhammed Kutty .K",
     portrait: "" as string,
   } satisfies WeddingPerson,
-  mainDate: "2026-12-19T18:00:00+05:30",
+  mainDate: "2026-12-19T16:00:00+05:30",
   secondaryDate: "1448 Rajab —10",
   countdown: {
     before: "Celebration begins in",
@@ -76,7 +76,7 @@ export const wedding = {
     {
       id: "wedding",
       title: "Wedding",
-      start: "2026-12-19T18:00:00+05:30",
+      start: "2026-12-19T16:00:00+05:30",
       end: "2026-12-19T21:00:00+05:30",
       venue: "Palace.ry Resorts",
       address: "Vazhakkad",
