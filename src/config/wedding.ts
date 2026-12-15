@@ -115,7 +115,9 @@ export const wedding = {
   },
   site: {
     title: "Fawaz & Femina — Wedding Invitation",
-    description: "Celebrate the wedding of Fawaz & Femina on Saturday, 19 December 2026, from 11:00 am to 2:00 pm at B.Resort, Vazhakkad.",
+    description: "Celebrate the wedding of Fawaz & Femina on Saturday, 19 December 2026, from 4:00 pm to 9:00 pm at Palace.ry Resorts, Vazhakkad.",
+    url: "https://fawazfemina.vercel.app/",
+    shareImage: moment1,
   },
 };
 
