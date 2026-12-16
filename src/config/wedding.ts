@@ -1,5 +1,4 @@
 // All invitation content lives here. Edit freely — no text is hard-coded in components.
-// import moment1 from "@/assets/moment-1.jpg";
 import moment1 from "@/assets/wedding-card.png";
 import moment2 from "@/assets/moment-2.jpg";
 import moment3 from "@/assets/moment-3.jpg";
@@ -81,7 +80,6 @@ export const wedding = {
       end: "2026-12-19T21:00:00+05:30",
       venue: "Palace.ry Resorts",
       address: "Vazhakkad",
-      // mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palace.ry+Resorts+Vazhakkad",
       mapsUrl: "https://maps.app.goo.gl/gJUmJ8dxfAQ1oAQGA",
     },
   ] as WeddingEvent[],
