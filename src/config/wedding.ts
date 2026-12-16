@@ -67,15 +67,15 @@ export const wedding = {
   },
   sections: {
     families: { eyebrow: "With the blessings of", title: "Our Families" },
-    events: { eyebrow: "Join us for", title: "The Wedding" },
+    events: { eyebrow: "Join us for", title: "Nikkah Ceremony" },
     gallery: { eyebrow: "A few frames", title: "Our Moments" },
     rsvp: { eyebrow: "Kindly respond", title: "RSVP", deadline: "" },
     contact: { eyebrow: "For any queries", title: "Get in Touch" },
   },
   events: [
     {
-      id: "wedding",
-      title: "Wedding",
+      id: "nikkah",
+      title: "Nikkah Ceremony",
       start: "2026-12-19T16:00:00+05:30",
       end: "2026-12-19T21:00:00+05:30",
       venue: "Palace.ry Resorts",

@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: wedding.site.description },
       { property: "og:type", content: "website" },
       { property: "og:url", content: wedding.site.url },
-      { property: "og:image", content: shareImageUrl },
+      { property: "og:image || yyyyyyyyyy", content: shareImageUrl },
       { property: "og:image:alt", content: "Fawaz and Femina, together on their wedding day" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: wedding.site.title },
