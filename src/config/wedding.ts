@@ -114,10 +114,10 @@ export const wedding = {
     success: "Thank you! Your response has been received.",
   },
   site: {
-    title: "Fawaz & Femina — nikkah ceremony Invitation",
-    description: "Celebrate the nikkah ceremony of Fawaz & Femina on Saturday, 19 December 2026, from 4:00 pm to 9:00 pm at Palace.ry Resorts, Vazhakkad.",
+    title: "Fawaz & Femina | Nikkah Anniversary",
+    description: "Celebrate the Nikkah anniversary of Fawaz & Femina on Saturday, 19 December 2026, from 4:00 pm to 9:00 pm at Palace.ry Resorts, Vazhakkad.",
     url: "https://fawazfemina.vercel.app/",
-    shareImage: "/wedding-card.png",
+    shareImage: "/wedding-preview.jpg",
   },
 };
 
