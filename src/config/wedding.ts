@@ -1,5 +1,6 @@
 // All invitation content lives here. Edit freely — no text is hard-coded in components.
-import moment1 from "@/assets/moment-1.jpg";
+// import moment1 from "@/assets/moment-1.jpg";
+import moment1 from "@/assets/wedding-card.png";
 import moment2 from "@/assets/moment-2.jpg";
 import moment3 from "@/assets/moment-3.jpg";
 
